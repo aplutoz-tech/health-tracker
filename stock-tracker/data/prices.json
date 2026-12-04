@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-04T01:44:17.711671",
+  "last_updated": "2026-12-04T13:37:23.645842",
   "prices": {
     "8299": {
       "symbol": "8299",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:13.234714",
+      "timestamp": "2026-12-04T13:37:19.025911",
       "name": "群聯",
-      "price": 1840.0,
+      "price": 1760.0,
       "open": 1880.0,
       "high": 1890.0,
-      "low": 1825.0,
+      "low": 1760.0,
       "prev_close": 1835.0,
       "volume": 0,
       "alerts": {
@@ -20,12 +20,12 @@
     "8027": {
       "symbol": "8027",
       "market": "OTC",
-      "timestamp": "2026-12-04T01:44:13.734990",
+      "timestamp": "2026-12-04T13:37:19.509089",
       "name": "鈦昇",
-      "price": 125.5,
+      "price": 121.0,
       "open": 128.0,
       "high": 128.0,
-      "low": 123.0,
+      "low": 119.5,
       "prev_close": 126.5,
       "volume": 0,
       "alerts": {
@@ -36,12 +36,12 @@
     "2301": {
       "symbol": "2301",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:14.290940",
+      "timestamp": "2026-12-04T13:37:19.991631",
       "name": "光寶科",
-      "price": 229.5,
+      "price": 218.0,
       "open": 230.0,
       "high": 233.5,
-      "low": 223.5,
+      "low": 217.5,
       "prev_close": 230.0,
       "volume": 0,
       "alerts": {
@@ -52,12 +52,12 @@
     "1802": {
       "symbol": "1802",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:14.761795",
+      "timestamp": "2026-12-04T13:37:20.494490",
       "name": "台玻",
-      "price": 68.7,
+      "price": 66.2,
       "open": 69.3,
       "high": 70.2,
-      "low": 67.3,
+      "low": 65.7,
       "prev_close": 68.7,
       "volume": 0,
       "alerts": {
@@ -68,12 +68,12 @@
     "6781": {
       "symbol": "6781",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:15.414699",
+      "timestamp": "2026-12-04T13:37:20.978413",
       "name": "AES-KY",
-      "price": 709.0,
+      "price": 697.0,
       "open": 735.0,
       "high": 738.0,
-      "low": 706.0,
+      "low": 695.0,
       "prev_close": 726.0,
       "volume": 0,
       "alerts": {
@@ -84,12 +84,12 @@
     "2330": {
       "symbol": "2330",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:15.882097",
+      "timestamp": "2026-12-04T13:37:21.914143",
       "name": "台積電",
-      "price": 2315.0,
+      "price": 2260.0,
       "open": 2330.0,
       "high": 2335.0,
-      "low": 2305.0,
+      "low": 2255.0,
       "prev_close": 2315.0,
       "volume": 0,
       "alerts": {
@@ -100,12 +100,12 @@
     "3324": {
       "symbol": "3324",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:16.446821",
+      "timestamp": "2026-12-04T13:37:22.397476",
       "name": "雙鴻",
-      "price": 974.0,
+      "price": 920.0,
       "open": 990.0,
       "high": 990.0,
-      "low": 952.0,
+      "low": 914.0,
       "prev_close": 983.0,
       "volume": 0,
       "alerts": {
@@ -116,12 +116,12 @@
     "6207": {
       "symbol": "6207",
       "market": "OTC",
-      "timestamp": "2026-12-04T01:44:16.945069",
+      "timestamp": "2026-12-04T13:37:22.879313",
       "name": "雷科",
-      "price": 90.0,
+      "price": 86.7,
       "open": 91.8,
       "high": 93.0,
-      "low": 87.8,
+      "low": 85.8,
       "prev_close": 90.9,
       "volume": 0,
       "alerts": {
@@ -132,12 +132,12 @@
     "2492": {
       "symbol": "2492",
       "market": "TSE",
-      "timestamp": "2026-12-04T01:44:17.411485",
+      "timestamp": "2026-12-04T13:37:23.345600",
       "name": "華新科",
-      "price": 262.0,
+      "price": 261.0,
       "open": 279.5,
       "high": 280.5,
-      "low": 257.0,
+      "low": 253.0,
       "prev_close": 270.5,
       "volume": 0,
       "alerts": {
